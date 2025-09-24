@@ -1,0 +1,12 @@
+{
+    "stripe": {
+        "secret_key": "sk_test"
+    },
+    "paypal": {
+        "client_id": "your Key",
+        "client_secret": "your key"
+    },
+    "webhook": {
+        "webhook_secret": "Your webhook "
+    }
+}

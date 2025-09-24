@@ -1,0 +1,25 @@
+# Enable Rewrite Engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>
+
+# Default index file
+DirectoryIndex index.php
+
+# Security: Disable directory listing
+Options -Indexes
+
+
+
+
+# Force PHP 8.1 for this folder
+<IfModule mime_module>
+   AddHandler application/x-httpd-alt-php81 .php
+</IfModule>
+
+
+RewriteEngine On
+
+# Agar request kisi PHP file ki hai bina .php ke
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^/]+)$ $1.php [L]
