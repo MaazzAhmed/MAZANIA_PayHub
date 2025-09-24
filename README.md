@@ -1,4 +1,4 @@
-# 💳 Payment Integration System
+# 💳 MAZANIA PayHub (Payment Integration System)
 
 This repository contains two main modules:
 
